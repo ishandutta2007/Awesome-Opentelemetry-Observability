@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Opentelemetry-Observability/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Opentelemetry-Observability?style=flat-square&logo=github&color=yellow" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Opentelemetry-Observability/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Opentelemetry-Observability?style=flat-square&logo=github&color=yellow" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Opentelemetry-Observability/forks"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Opentelemetry-Observability?style=flat-square&logo=github&color=blue" alt="GitHub Forks" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Opentelemetry-Observability/issues"><img src="https://img.shields.io/github/issues/ishandutta2007/Awesome-Opentelemetry-Observability?style=flat-square&logo=github&color=red" alt="GitHub Issues" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Opentelemetry-Observability/blob/main/LICENSE"><img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Opentelemetry-Observability?style=flat-square&color=green" alt="License" /></a>
@@ -47,9 +47,9 @@ The **observability market** is estimated at **$2.8–$3.5B (2024)** and project
 
 ---
 
-## 🌟 Open-Source GitHub Projects (Sorted by Stars ↓)
+## 🌟 Open-Source GitHub Projects (Sorted by GitHub_Stars ↓)
 
-| Project | Stars | License | Description |
+| Project | GitHub_Stars | License | Description |
 |---------|-------|---------|-------------|
 | <a href="https://github.com/prometheus/prometheus/stargazers"><img src="https://img.shields.io/github/stars/prometheus/prometheus?style=social&color=white" alt="Prometheus Stars"/></a> **Prometheus** | 68,411 | Apache-2.0 | The Prometheus monitoring system and time series database. CNCF-graduated metrics collection and alerting toolkit, categorized in "Adopt" alongside OpenTelemetry in CNCF's 2026 survey. Pairs with Tempo/SigNoz for metrics. |
 | <a href="https://github.com/SigNoz/signoz/stargazers"><img src="https://img.shields.io/github/stars/SigNoz/signoz?style=social&color=white" alt="SigNoz Stars"/></a> **SigNoz** | 32,858 | Apache-2.0 (open core) | Open-source **OpenTelemetry-native observability platform** built on OTel since day one. **Unified observability**: logs, metrics, traces, and exceptions in a single platform with correlated views. **APM**: out-of-box charts for p99 latency, error rate, Apdex, operations per second; database and external call monitoring. **Log management**: ClickHouse-powered instant search with quick filters and query builder. **Distributed tracing**: Flamegraphs and Gantt charts; click any span to see the entire trace. **Alerts**: on any telemetry signal (logs, metrics, traces) with threshold, anomaly, and Apdex-based detection; notification channels and alert history. **Metrics & dashboards**: query builder with aggregations, filters, formulas; multiple panel types. **Exceptions**: automatic monitoring in Python, Java, Ruby, JavaScript. Best for: teams wanting a self-hosted Datadog/New Relic alternative with native OTel support and ClickHouse-backed cost efficiency. |
