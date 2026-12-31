@@ -68,6 +68,7 @@ The **observability market** is estimated at **$2.8–$3.5B (2024)** and project
 - **VictoriaMetrics** — Fast, cost-effective, scalable time-series database (MIT/Proprietary).
 - **Quickwit** — Cloud-native search engine for observability logs and traces (GPL-3.0).
 - **Parseable** — Lightweight, high-performance log analytics platform (Apache-2.0).
+- **[OpenTelemetry GenAI span processing in Node.js](https://github.com/neomundi-io/neomundi-integrations/tree/main/integrations/otel-node)** — Open-source Node.js processor for measuring model calls already traced with OpenTelemetry GenAI spans. The optional hosted measurements use the NeoMundi API.
 
 **Frameworks for building custom systems**: For a **self-hosted OTel-native observability platform**, **SigNoz** provides unified logs, metrics, traces, and exceptions in one ClickHouse-backed UI. For a **dedicated trace backend**, **Grafana Tempo** stores whole traces in object storage with TraceQL querying—but requires Grafana for UI and OTel Collector for ingestion. For **mature vendor-neutral tracing**, **Jaeger** is CNCF-graduated with broad adoption. For **the collection layer**, **OpenTelemetry Collector** is the standard—processing and exporting to any OTLP-compatible backend. None match Dynatrace's business-context enrichment, New Relic's NRDOT distributions and Pipeline Control, or Honeycomb's BubbleUp and SLOs out of the box.
 
